@@ -1,0 +1,32 @@
+<body>
+  <div class="logo">facebook</div>
+  <form class="login-card" aria-label="Facebook login form" onsubmit="return false;">
+    <div class="card-title">Log in to Facebook</div>
+    <input
+      id="email-phone"
+      type="text"
+      name="email-phone"
+      placeholder="Email address or phone number"
+      aria-label="Email address or phone number"
+      required
+      autocomplete="username"
+    />
+    <input
+      id="password"
+      type="password"
+      name="password"
+      placeholder="Password"
+      aria-label="Password"
+      required
+      autocomplete="current-password"
+    />
+    <button class="login-button" type="submit" aria-label="Log in to Facebook">
+      Log in
+    </button>
+    <div class="bottom-links" role="region" aria-live="polite" aria-label="Additional login options">
+      <a href="#" tabindex="0">Forgotten account?</a>·
+      <a href="#" tabindex="0">Sign up for Facebook</a>
+    </div>
+  </form>
+</body>
+</html>
